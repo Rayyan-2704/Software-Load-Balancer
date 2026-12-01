@@ -1,0 +1,47 @@
+[
+ {
+  "mode": "drain",
+  "client_errors": 0,
+  "requests": 117886,
+  "retried_attempts": 0,
+  "failed_attempts_on_b2": 0,
+  "b2_requests_before_action": 16258,
+  "b2_requests_after_action": 27,
+  "events": [
+   {
+    "t": 1795970361.655604,
+    "event": "DRAIN_START",
+    "backend": "b2",
+    "active": 25,
+    "t_rel": 0.0
+   },
+   {
+    "t": 1795970361.705935,
+    "event": "DRAINED",
+    "backend": "b2",
+    "waited_s": 0.05,
+    "t_rel": 0.051
+   }
+  ],
+  "b2_state_8s_after": "drained"
+ },
+ {
+  "mode": "kill",
+  "client_errors": 0,
+  "requests": 114644,
+  "retried_attempts": 11219,
+  "failed_attempts_on_b2": 11219,
+  "b2_requests_before_action": 16311,
+  "b2_requests_after_action": 0,
+  "events": [
+   {
+    "t": 1795970385.382268,
+    "event": "DOWN",
+    "backend": "b2",
+    "reason": "3 consecutive failed probes (connection refused)",
+    "t_rel": 2.844
+   }
+  ],
+  "b2_state_8s_after": "down"
+ }
+]

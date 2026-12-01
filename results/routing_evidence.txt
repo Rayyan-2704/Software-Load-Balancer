@@ -1,0 +1,29 @@
+# ip route (static routes)
+[client1]
+  default via 10.10.1.1 dev eth0 
+  10.10.1.0/24 dev eth0 proto kernel scope link src 10.10.1.10 
+[r1]
+  10.10.1.0/24 dev eth0 proto kernel scope link src 10.10.1.1 
+  10.10.2.0/24 dev eth1 proto kernel scope link src 10.10.2.1 
+  10.10.3.0/24 via 10.10.2.2 dev eth1 
+[r2]
+  10.10.1.0/24 via 10.10.2.1 dev eth0 
+  10.10.2.0/24 dev eth0 proto kernel scope link src 10.10.2.2 
+  10.10.3.0/24 dev eth1 proto kernel scope link src 10.10.3.1 
+[lb]
+  10.10.1.0/24 via 10.10.2.1 dev eth0 
+  10.10.2.0/24 dev eth0 proto kernel scope link src 10.10.2.10 
+  10.10.3.0/24 via 10.10.2.2 dev eth0 
+[b1]
+  default via 10.10.3.1 dev eth0 
+  10.10.3.0/24 dev eth0 proto kernel scope link src 10.10.3.11 
+
+# traceroute client1 -> backend b1 (10.10.3.11)
+  traceroute to 10.10.3.11 (10.10.3.11), 30 hops max, 60 byte packets
+   1  10.10.1.1  0.195 ms
+   2  10.10.2.2  0.156 ms
+   3  10.10.3.11  0.141 ms
+# traceroute client1 -> load balancer (10.10.2.10)
+  traceroute to 10.10.2.10 (10.10.2.10), 30 hops max, 60 byte packets
+   1  10.10.1.1  0.021 ms
+   2  10.10.2.10  0.012 ms

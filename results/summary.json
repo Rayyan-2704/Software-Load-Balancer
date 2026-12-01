@@ -1,0 +1,770 @@
+{
+ "n_trials": 150,
+ "main_rows": [
+  {
+   "System": "HAProxy leastconn",
+   "Conn.": 50,
+   "Runs": 3,
+   "Req/s": "3821 \u00b1 9",
+   "p50 ms": "10.5 \u00b1 0.0",
+   "p95 ms": "68.9 \u00b1 0.1",
+   "p99 ms": "82.7 \u00b1 0.0",
+   "LB CPU %": "18 \u00b1 0",
+   "Errors": 0,
+   "Req/s before kill": "3928 \u00b1 11",
+   "Req/s during outage": "4392 \u00b1 24"
+  },
+  {
+   "System": "Python LC",
+   "Conn.": 50,
+   "Runs": 3,
+   "Req/s": "3599 \u00b1 16",
+   "p50 ms": "10.9 \u00b1 0.0",
+   "p95 ms": "68.2 \u00b1 0.0",
+   "p99 ms": "82.7 \u00b1 0.1",
+   "LB CPU %": "48 \u00b1 1",
+   "Errors": 0,
+   "Req/s before kill": "3735 \u00b1 9",
+   "Req/s during outage": "3348 \u00b1 25"
+  },
+  {
+   "System": "Python RR",
+   "Conn.": 50,
+   "Runs": 3,
+   "Req/s": "713 \u00b1 1",
+   "p50 ms": "71.6 \u00b1 0.1",
+   "p95 ms": "233.6 \u00b1 0.2",
+   "p99 ms": "245.2 \u00b1 0.0",
+   "LB CPU %": "15 \u00b1 0",
+   "Errors": 0,
+   "Req/s before kill": "782 \u00b1 0",
+   "Req/s during outage": "572 \u00b1 7"
+  },
+  {
+   "System": "Python dynamic",
+   "Conn.": 50,
+   "Runs": 3,
+   "Req/s": "3871 \u00b1 28",
+   "p50 ms": "10.5 \u00b1 0.0",
+   "p95 ms": "63.9 \u00b1 1.2",
+   "p99 ms": "86.1 \u00b1 0.7",
+   "LB CPU %": "58 \u00b1 1",
+   "Errors": 0,
+   "Req/s before kill": "4012 \u00b1 34",
+   "Req/s during outage": "3632 \u00b1 19"
+  },
+  {
+   "System": "HAProxy RR",
+   "Conn.": 200,
+   "Runs": 3,
+   "Req/s": "727 \u00b1 0",
+   "p50 ms": "419.7 \u00b1 0.2",
+   "p95 ms": "997.0 \u00b1 0.5",
+   "p99 ms": "1018.0 \u00b1 0.5",
+   "LB CPU %": "7 \u00b1 0",
+   "Errors": 0,
+   "Req/s before kill": "790 \u00b1 1",
+   "Req/s during outage": "630 \u00b1 0"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Conn.": 200,
+   "Runs": 3,
+   "Req/s": "10245 \u00b1 27",
+   "p50 ms": "9.7 \u00b1 0.1",
+   "p95 ms": "227.7 \u00b1 0.1",
+   "p99 ms": "312.5 \u00b1 0.2",
+   "LB CPU %": "34 \u00b1 0",
+   "Errors": 0,
+   "Req/s before kill": "10370 \u00b1 71",
+   "Req/s during outage": "12507 \u00b1 20"
+  },
+  {
+   "System": "HAProxy source",
+   "Conn.": 200,
+   "Runs": 3,
+   "Req/s": "746 \u00b1 1",
+   "p50 ms": "272.7 \u00b1 1.6",
+   "p95 ms": "281.2 \u00b1 0.6",
+   "p99 ms": "288.9 \u00b1 5.3",
+   "LB CPU %": "4 \u00b1 0",
+   "Errors": 0,
+   "Req/s before kill": "746 \u00b1 3",
+   "Req/s during outage": "746 \u00b1 3"
+  },
+  {
+   "System": "Python IP-hash",
+   "Conn.": 200,
+   "Runs": 3,
+   "Req/s": "10069 \u00b1 136",
+   "p50 ms": "19.6 \u00b1 0.3",
+   "p95 ms": "24.8 \u00b1 0.4",
+   "p99 ms": "28.0 \u00b1 0.5",
+   "LB CPU %": "88 \u00b1 1",
+   "Errors": 0,
+   "Req/s before kill": "10064 \u00b1 238",
+   "Req/s during outage": "10141 \u00b1 118"
+  },
+  {
+   "System": "Python LC",
+   "Conn.": 200,
+   "Runs": 3,
+   "Req/s": "9213 \u00b1 43",
+   "p50 ms": "14.3 \u00b1 0.2",
+   "p95 ms": "221.5 \u00b1 0.2",
+   "p99 ms": "305.1 \u00b1 1.1",
+   "LB CPU %": "92 \u00b1 1",
+   "Errors": 0,
+   "Req/s before kill": "9666 \u00b1 115",
+   "Req/s during outage": "8223 \u00b1 292"
+  },
+  {
+   "System": "Python RR",
+   "Conn.": 200,
+   "Runs": 3,
+   "Req/s": "722 \u00b1 2",
+   "p50 ms": "418.5 \u00b1 1.7",
+   "p95 ms": "996.2 \u00b1 0.0",
+   "p99 ms": "1016.0 \u00b1 0.6",
+   "LB CPU %": "16 \u00b1 0",
+   "Errors": 0,
+   "Req/s before kill": "791 \u00b1 0",
+   "Req/s during outage": "567 \u00b1 3"
+  },
+  {
+   "System": "Python Thompson",
+   "Conn.": 200,
+   "Runs": 3,
+   "Req/s": "10712 \u00b1 158",
+   "p50 ms": "15.8 \u00b1 0.1",
+   "p95 ms": "38.1 \u00b1 0.8",
+   "p99 ms": "58.7 \u00b1 1.1",
+   "LB CPU %": "98 \u00b1 0",
+   "Errors": 0,
+   "Req/s before kill": "11164 \u00b1 334",
+   "Req/s during outage": "9581 \u00b1 28"
+  },
+  {
+   "System": "Python dynamic",
+   "Conn.": 200,
+   "Runs": 3,
+   "Req/s": "9787 \u00b1 46",
+   "p50 ms": "14.6 \u00b1 0.3",
+   "p95 ms": "199.6 \u00b1 1.8",
+   "p99 ms": "288.7 \u00b1 4.0",
+   "LB CPU %": "96 \u00b1 1",
+   "Errors": 0,
+   "Req/s before kill": "10257 \u00b1 77",
+   "Req/s during outage": "9045 \u00b1 154"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Conn.": 500,
+   "Runs": 3,
+   "Req/s": "10775 \u00b1 41",
+   "p50 ms": "22.8 \u00b1 0.2",
+   "p95 ms": "568.4 \u00b1 0.3",
+   "p99 ms": "779.6 \u00b1 0.7",
+   "LB CPU %": "39 \u00b1 0",
+   "Errors": 0,
+   "Req/s before kill": "11585 \u00b1 59",
+   "Req/s during outage": "11623 \u00b1 63"
+  },
+  {
+   "System": "Python LC",
+   "Conn.": 500,
+   "Runs": 3,
+   "Req/s": "11519 \u00b1 136",
+   "p50 ms": "25.4 \u00b1 3.1",
+   "p95 ms": "496.7 \u00b1 3.0",
+   "p99 ms": "730.8 \u00b1 5.4",
+   "LB CPU %": "97 \u00b1 1",
+   "Errors": 0,
+   "Req/s before kill": "12244 \u00b1 255",
+   "Req/s during outage": "10056 \u00b1 384"
+  },
+  {
+   "System": "Python RR",
+   "Conn.": 500,
+   "Runs": 3,
+   "Req/s": "746 \u00b1 2",
+   "p50 ms": "852.3 \u00b1 45.6",
+   "p95 ms": "2535.1 \u00b1 0.9",
+   "p99 ms": "2547.4 \u00b1 4.9",
+   "LB CPU %": "17 \u00b1 1",
+   "Errors": 0,
+   "Req/s before kill": "824 \u00b1 1",
+   "Req/s during outage": "571 \u00b1 6"
+  },
+  {
+   "System": "Python dynamic",
+   "Conn.": 500,
+   "Runs": 3,
+   "Req/s": "10330 \u00b1 227",
+   "p50 ms": "34.0 \u00b1 0.9",
+   "p95 ms": "507.3 \u00b1 39.6",
+   "p99 ms": "816.7 \u00b1 104.6",
+   "LB CPU %": "98 \u00b1 0",
+   "Errors": 0,
+   "Req/s before kill": "10727 \u00b1 405",
+   "Req/s during outage": "9658 \u00b1 549"
+  }
+ ],
+ "failmodes_rows": [
+  {
+   "System": "HAProxy leastconn",
+   "Failure": "kill",
+   "Runs": 3,
+   "Detection s": "2.82 \u00b1 0.06",
+   "Re-admission s": "1.85 \u00b1 0.00",
+   "Client errors": 0,
+   "p99 ms": "165 \u00b1 0",
+   "Max latency ms": "225 \u00b1 16",
+   "LB retries": "15356 \u00b1 132",
+   "Req/s before": "6814 \u00b1 6",
+   "Req/s during outage": "7143 \u00b1 31"
+  },
+  {
+   "System": "Python LC",
+   "Failure": "kill",
+   "Runs": 3,
+   "Detection s": "2.29 \u00b1 0.21",
+   "Re-admission s": "1.62 \u00b1 0.38",
+   "Client errors": 0,
+   "p99 ms": "164 \u00b1 0",
+   "Max latency ms": "213 \u00b1 2",
+   "LB retries": "9186 \u00b1 1134",
+   "Req/s before": "6583 \u00b1 90",
+   "Req/s during outage": "5311 \u00b1 37"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Failure": "freeze",
+   "Runs": 3,
+   "Detection s": "5.82 \u00b1 0.06",
+   "Re-admission s": "1.85 \u00b1 0.00",
+   "Client errors": 0,
+   "p99 ms": "4092 \u00b1 7",
+   "Max latency ms": "5196 \u00b1 6",
+   "LB retries": "100 \u00b1 0",
+   "Req/s before": "6817 \u00b1 33",
+   "Req/s during outage": "4949 \u00b1 18"
+  },
+  {
+   "System": "Python LC",
+   "Failure": "freeze",
+   "Runs": 3,
+   "Detection s": "3.30 \u00b1 0.21",
+   "Re-admission s": "0.31 \u00b1 0.21",
+   "Client errors": 0,
+   "p99 ms": "3137 \u00b1 17",
+   "Max latency ms": "5161 \u00b1 11",
+   "LB retries": "25 \u00b1 0",
+   "Req/s before": "6568 \u00b1 53",
+   "Req/s during outage": "5142 \u00b1 10"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Failure": "blackhole",
+   "Runs": 3,
+   "Detection s": "5.78 \u00b1 0.06",
+   "Re-admission s": "1.85 \u00b1 0.00",
+   "Client errors": 0,
+   "p99 ms": "3139 \u00b1 6",
+   "Max latency ms": "5174 \u00b1 13",
+   "LB retries": "75 \u00b1 0",
+   "Req/s before": "6769 \u00b1 51",
+   "Req/s during outage": "5270 \u00b1 20"
+  },
+  {
+   "System": "Python LC",
+   "Failure": "blackhole",
+   "Runs": 3,
+   "Detection s": "3.31 \u00b1 0.21",
+   "Re-admission s": "1.32 \u00b1 0.21",
+   "Client errors": 0,
+   "p99 ms": "3122 \u00b1 7",
+   "Max latency ms": "5159 \u00b1 18",
+   "LB retries": "25 \u00b1 0",
+   "Req/s before": "6600 \u00b1 31",
+   "Req/s during outage": "5153 \u00b1 18"
+  }
+ ],
+ "retries_rows": [
+  {
+   "System": "Python LC",
+   "Retries": "retries on",
+   "Runs": 3,
+   "Client errors": "0 \u00b1 0",
+   "Error % of requests": "0.000",
+   "Detection s": "2.29 \u00b1 0.21",
+   "Requests": "219379 \u00b1 2397"
+  },
+  {
+   "System": "Python LC",
+   "Retries": "retries off",
+   "Runs": 3,
+   "Client errors": "10871 \u00b1 698",
+   "Error % of requests": "4.794",
+   "Detection s": "2.29 \u00b1 0.19",
+   "Requests": "226777 \u00b1 1819"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Retries": "retries on",
+   "Runs": 3,
+   "Client errors": "0 \u00b1 0",
+   "Error % of requests": "0.000",
+   "Detection s": "2.82 \u00b1 0.06",
+   "Requests": "232626 \u00b1 400"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Retries": "retries off",
+   "Runs": 3,
+   "Client errors": "83762 \u00b1 6677",
+   "Error % of requests": "27.235",
+   "Detection s": "2.85 \u00b1 0.00",
+   "Requests": "307549 \u00b1 7014"
+  }
+ ],
+ "hcparams_rows": [
+  {
+   "interval s": 0.5,
+   "fall": 3,
+   "Runs": 3,
+   "Measured detection s": "1.40 \u00b1 0.10",
+   "Min": "1.29",
+   "Max": "1.48",
+   "Model range s": "1.00 - 1.50",
+   "Model mean s": "1.25",
+   "Re-admission s": "0.90 \u00b1 0.10",
+   "Probes/s to farm": "8.0"
+  },
+  {
+   "interval s": 1.0,
+   "fall": 2,
+   "Runs": 3,
+   "Measured detection s": "1.26 \u00b1 0.19",
+   "Min": "1.04",
+   "Max": "1.38",
+   "Model range s": "1.00 - 2.00",
+   "Model mean s": "1.50",
+   "Re-admission s": "1.60 \u00b1 0.39",
+   "Probes/s to farm": "4.0"
+  },
+  {
+   "interval s": 1.0,
+   "fall": 3,
+   "Runs": 3,
+   "Measured detection s": "2.29 \u00b1 0.21",
+   "Min": "2.06",
+   "Max": "2.46",
+   "Model range s": "2.00 - 3.00",
+   "Model mean s": "2.50",
+   "Re-admission s": "1.62 \u00b1 0.38",
+   "Probes/s to farm": "4.0"
+  },
+  {
+   "interval s": 2.0,
+   "fall": 3,
+   "Runs": 3,
+   "Measured detection s": "4.75 \u00b1 0.74",
+   "Min": "4.23",
+   "Max": "5.60",
+   "Model range s": "4.00 - 6.00",
+   "Model mean s": "5.00",
+   "Re-admission s": "2.74 \u00b1 0.75",
+   "Probes/s to farm": "2.0"
+  }
+ ],
+ "falsealarm_rows": [
+  {
+   "fall": 1,
+   "Runs": 3,
+   "Failed probes": "11.0 \u00b1 5.3",
+   "False DOWN events (30 s, 4 backends)": "10.0 \u00b1 4.4",
+   "Probe loss %": "8.9"
+  },
+  {
+   "fall": 2,
+   "Runs": 3,
+   "Failed probes": "12.0 \u00b1 4.6",
+   "False DOWN events (30 s, 4 backends)": "1.0 \u00b1 1.0",
+   "Probe loss %": "9.7"
+  },
+  {
+   "fall": 3,
+   "Runs": 3,
+   "Failed probes": "12.7 \u00b1 1.5",
+   "False DOWN events (30 s, 4 backends)": "0.0 \u00b1 0.0",
+   "Probe loss %": "10.2"
+  }
+ ],
+ "impair_rows": [
+  {
+   "System": "HAProxy leastconn",
+   "Added RTT ms": 0,
+   "Runs": 3,
+   "Req/s": "10245 \u00b1 27",
+   "p50 ms": "9.7 \u00b1 0.1",
+   "p99 ms": "312.5 \u00b1 0.2",
+   "Detection s": "2.85 \u00b1 0.00",
+   "Re-admission s": "1.85 \u00b1 0.00",
+   "Errors": 0,
+   "LB CPU %": "34 \u00b1 0"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Added RTT ms": 20,
+   "Runs": 3,
+   "Req/s": "3972 \u00b1 7",
+   "p50 ms": "31.8 \u00b1 0.0",
+   "p99 ms": "329.3 \u00b1 0.1",
+   "Detection s": "2.85 \u00b1 0.00",
+   "Re-admission s": "2.08 \u00b1 0.06",
+   "Errors": 0,
+   "LB CPU %": "17 \u00b1 0"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Added RTT ms": 100,
+   "Runs": 3,
+   "Req/s": "1435 \u00b1 2",
+   "p50 ms": "113.3 \u00b1 0.1",
+   "p99 ms": "368.3 \u00b1 0.2",
+   "Detection s": "3.15 \u00b1 0.00",
+   "Re-admission s": "2.35 \u00b1 0.00",
+   "Errors": 0,
+   "LB CPU %": "9 \u00b1 0"
+  },
+  {
+   "System": "Python LC",
+   "Added RTT ms": 0,
+   "Runs": 3,
+   "Req/s": "9213 \u00b1 43",
+   "p50 ms": "14.3 \u00b1 0.2",
+   "p99 ms": "305.1 \u00b1 1.1",
+   "Detection s": "2.33 \u00b1 0.23",
+   "Re-admission s": "1.63 \u00b1 0.38",
+   "Errors": 0,
+   "LB CPU %": "92 \u00b1 1"
+  },
+  {
+   "System": "Python LC",
+   "Added RTT ms": 20,
+   "Runs": 3,
+   "Req/s": "3950 \u00b1 7",
+   "p50 ms": "32.0 \u00b1 0.1",
+   "p99 ms": "329.2 \u00b1 0.2",
+   "Detection s": "2.33 \u00b1 0.24",
+   "Re-admission s": "1.66 \u00b1 0.37",
+   "Errors": 0,
+   "LB CPU %": "52 \u00b1 2"
+  },
+  {
+   "System": "Python LC",
+   "Added RTT ms": 100,
+   "Runs": 3,
+   "Req/s": "1441 \u00b1 2",
+   "p50 ms": "113.2 \u00b1 0.1",
+   "p99 ms": "368.7 \u00b1 0.4",
+   "Detection s": "2.39 \u00b1 0.20",
+   "Re-admission s": "1.49 \u00b1 0.20",
+   "Errors": 0,
+   "LB CPU %": "24 \u00b1 0"
+  }
+ ],
+ "bandwidth_loss_rows": [
+  {
+   "System": "HAProxy leastconn",
+   "Condition": "none",
+   "Runs": 3,
+   "Req/s": "10299 \u00b1 185",
+   "p50 ms": "12.9 \u00b1 0.4",
+   "p99 ms": "250.7 \u00b1 0.8",
+   "Errors": 0,
+   "LB CPU %": "33 \u00b1 0"
+  },
+  {
+   "System": "Python LC",
+   "Condition": "none",
+   "Runs": 3,
+   "Req/s": "9711 \u00b1 211",
+   "p50 ms": "15.4 \u00b1 0.4",
+   "p99 ms": "248.0 \u00b1 0.1",
+   "Errors": 0,
+   "LB CPU %": "90 \u00b1 1"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Condition": "tbf 50 Mbit/s",
+   "Runs": 3,
+   "Req/s": "9006 \u00b1 4",
+   "p50 ms": "15.6 \u00b1 0.1",
+   "p99 ms": "252.2 \u00b1 0.8",
+   "Errors": 0,
+   "LB CPU %": "36 \u00b1 0"
+  },
+  {
+   "System": "Python LC",
+   "Condition": "tbf 50 Mbit/s",
+   "Runs": 3,
+   "Req/s": "8797 \u00b1 125",
+   "p50 ms": "16.3 \u00b1 0.3",
+   "p99 ms": "251.6 \u00b1 0.2",
+   "Errors": 0,
+   "LB CPU %": "90 \u00b1 1"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Condition": "tbf 10 Mbit/s",
+   "Runs": 3,
+   "Req/s": "1806 \u00b1 0",
+   "p50 ms": "93.1 \u00b1 0.0",
+   "p99 ms": "281.4 \u00b1 0.0",
+   "Errors": 0,
+   "LB CPU %": "18 \u00b1 0"
+  },
+  {
+   "System": "Python LC",
+   "Condition": "tbf 10 Mbit/s",
+   "Runs": 3,
+   "Req/s": "1805 \u00b1 1",
+   "p50 ms": "93.1 \u00b1 0.0",
+   "p99 ms": "281.5 \u00b1 0.1",
+   "Errors": 0,
+   "LB CPU %": "39 \u00b1 2"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Condition": "loss 1% per direction",
+   "Runs": 3,
+   "Req/s": "8203 \u00b1 51",
+   "p50 ms": "12.9 \u00b1 0.3",
+   "p99 ms": "262.4 \u00b1 0.7",
+   "Errors": 0,
+   "LB CPU %": "30 \u00b1 0"
+  },
+  {
+   "System": "Python LC",
+   "Condition": "loss 1% per direction",
+   "Runs": 3,
+   "Req/s": "8112 \u00b1 118",
+   "p50 ms": "13.5 \u00b1 0.2",
+   "p99 ms": "258.0 \u00b1 0.5",
+   "Errors": 0,
+   "LB CPU %": "83 \u00b1 2"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Condition": "loss 2% per direction",
+   "Runs": 3,
+   "Req/s": "6669 \u00b1 17",
+   "p50 ms": "12.3 \u00b1 0.1",
+   "p99 ms": "293.6 \u00b1 3.2",
+   "Errors": 0,
+   "LB CPU %": "26 \u00b1 1"
+  },
+  {
+   "System": "Python LC",
+   "Condition": "loss 2% per direction",
+   "Runs": 3,
+   "Req/s": "6482 \u00b1 31",
+   "p50 ms": "13.2 \u00b1 0.4",
+   "p99 ms": "287.6 \u00b1 0.8",
+   "Errors": 0,
+   "LB CPU %": "80 \u00b1 2"
+  }
+ ],
+ "satur_rows": [
+  {
+   "System": "HAProxy leastconn",
+   "Conn.": 50,
+   "Runs": 3,
+   "Req/s": "25590 \u00b1 538",
+   "p50 ms": "1.63 \u00b1 0.03",
+   "p99 ms": "4.7 \u00b1 0.2",
+   "LB CPU %": "64 \u00b1 1",
+   "Req/s per CPU-core": "40245"
+  },
+  {
+   "System": "Python LC",
+   "Conn.": 50,
+   "Runs": 3,
+   "Req/s": "14112 \u00b1 668",
+   "p50 ms": "3.35 \u00b1 0.09",
+   "p99 ms": "6.7 \u00b1 0.5",
+   "LB CPU %": "97 \u00b1 0",
+   "Req/s per CPU-core": "14493"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Conn.": 200,
+   "Runs": 3,
+   "Req/s": "29764 \u00b1 441",
+   "p50 ms": "5.33 \u00b1 0.04",
+   "p99 ms": "13.7 \u00b1 0.9",
+   "LB CPU %": "73 \u00b1 1",
+   "Req/s per CPU-core": "40703"
+  },
+  {
+   "System": "Python LC",
+   "Conn.": 200,
+   "Runs": 3,
+   "Req/s": "12834 \u00b1 649",
+   "p50 ms": "14.63 \u00b1 0.81",
+   "p99 ms": "26.0 \u00b1 1.1",
+   "LB CPU %": "98 \u00b1 1",
+   "Req/s per CPU-core": "13159"
+  },
+  {
+   "System": "HAProxy leastconn",
+   "Conn.": 500,
+   "Runs": 3,
+   "Req/s": "28159 \u00b1 825",
+   "p50 ms": "14.27 \u00b1 0.27",
+   "p99 ms": "37.2 \u00b1 2.1",
+   "LB CPU %": "73 \u00b1 6",
+   "Req/s per CPU-core": "38413"
+  },
+  {
+   "System": "Python LC",
+   "Conn.": 500,
+   "Runs": 3,
+   "Req/s": "13001 \u00b1 727",
+   "p50 ms": "36.14 \u00b1 1.53",
+   "p99 ms": "65.8 \u00b1 3.7",
+   "LB CPU %": "98 \u00b1 0",
+   "Req/s per CPU-core": "13320"
+  }
+ ],
+ "iphash_stability": {
+  "py-ip": {
+   "sources": 64,
+   "sticky_sources": 64,
+   "distribution": {
+    "b1": 15,
+    "b2": 16,
+    "b3": 16,
+    "b4": 17
+   },
+   "clients_on_b2": 16,
+   "clients_not_on_b2": 48,
+   "moved_although_backend_healthy": 35,
+   "b2_marked_down": true,
+   "b2_marked_up": true,
+   "b2_clients_all_moved": true,
+   "returned_to_original_after_recovery": 64
+  },
+  "py-ch": {
+   "sources": 64,
+   "sticky_sources": 64,
+   "distribution": {
+    "b1": 27,
+    "b2": 6,
+    "b3": 5,
+    "b4": 26
+   },
+   "clients_on_b2": 6,
+   "clients_not_on_b2": 58,
+   "moved_although_backend_healthy": 0,
+   "b2_marked_down": true,
+   "b2_marked_up": true,
+   "b2_clients_all_moved": true,
+   "returned_to_original_after_recovery": 64
+  },
+  "hap-src": {
+   "sources": 64,
+   "sticky_sources": 64,
+   "distribution": {
+    "b1": 16,
+    "b2": 16,
+    "b3": 16,
+    "b4": 16
+   },
+   "clients_on_b2": 16,
+   "clients_not_on_b2": 48,
+   "moved_although_backend_healthy": 33,
+   "b2_marked_down": true,
+   "b2_marked_up": true,
+   "b2_clients_all_moved": true,
+   "returned_to_original_after_recovery": 64
+  },
+  "hap-srcc": {
+   "sources": 64,
+   "sticky_sources": 64,
+   "distribution": {
+    "b1": 23,
+    "b2": 9,
+    "b3": 15,
+    "b4": 17
+   },
+   "clients_on_b2": 9,
+   "clients_not_on_b2": 55,
+   "moved_although_backend_healthy": 0,
+   "b2_marked_down": true,
+   "b2_marked_up": true,
+   "b2_clients_all_moved": true,
+   "returned_to_original_after_recovery": 64
+  }
+ },
+ "drain": [
+  {
+   "mode": "drain",
+   "client_errors": 0,
+   "requests": 117886,
+   "retried_attempts": 0,
+   "failed_attempts_on_b2": 0,
+   "b2_requests_before_action": 16258,
+   "b2_requests_after_action": 27,
+   "events": [
+    {
+     "t": 1795970361.655604,
+     "event": "DRAIN_START",
+     "backend": "b2",
+     "active": 25,
+     "t_rel": 0.0
+    },
+    {
+     "t": 1795970361.705935,
+     "event": "DRAINED",
+     "backend": "b2",
+     "waited_s": 0.05,
+     "t_rel": 0.051
+    }
+   ],
+   "b2_state_8s_after": "drained"
+  },
+  {
+   "mode": "kill",
+   "client_errors": 0,
+   "requests": 114644,
+   "retried_attempts": 11219,
+   "failed_attempts_on_b2": 11219,
+   "b2_requests_before_action": 16311,
+   "b2_requests_after_action": 0,
+   "events": [
+    {
+     "t": 1795970385.382268,
+     "event": "DOWN",
+     "backend": "b2",
+     "reason": "3 consecutive failed probes (connection refused)",
+     "t_rel": 2.844
+    }
+   ],
+   "b2_state_8s_after": "down"
+  }
+ ],
+ "trials_by_exp": {
+  "failmodes": 18,
+  "falsealarm": 9,
+  "hcparams": 9,
+  "impair": 12,
+  "loss": 12,
+  "main": 48,
+  "noretry": 6,
+  "rate": 18,
+  "satur": 18
+ }
+}

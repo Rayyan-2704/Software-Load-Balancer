@@ -1,0 +1,70 @@
+{
+ "py-ip": {
+  "sources": 64,
+  "sticky_sources": 64,
+  "distribution": {
+   "b1": 15,
+   "b2": 16,
+   "b3": 16,
+   "b4": 17
+  },
+  "clients_on_b2": 16,
+  "clients_not_on_b2": 48,
+  "moved_although_backend_healthy": 35,
+  "b2_marked_down": true,
+  "b2_marked_up": true,
+  "b2_clients_all_moved": true,
+  "returned_to_original_after_recovery": 64
+ },
+ "py-ch": {
+  "sources": 64,
+  "sticky_sources": 64,
+  "distribution": {
+   "b1": 27,
+   "b2": 6,
+   "b3": 5,
+   "b4": 26
+  },
+  "clients_on_b2": 6,
+  "clients_not_on_b2": 58,
+  "moved_although_backend_healthy": 0,
+  "b2_marked_down": true,
+  "b2_marked_up": true,
+  "b2_clients_all_moved": true,
+  "returned_to_original_after_recovery": 64
+ },
+ "hap-src": {
+  "sources": 64,
+  "sticky_sources": 64,
+  "distribution": {
+   "b1": 16,
+   "b2": 16,
+   "b3": 16,
+   "b4": 16
+  },
+  "clients_on_b2": 16,
+  "clients_not_on_b2": 48,
+  "moved_although_backend_healthy": 33,
+  "b2_marked_down": true,
+  "b2_marked_up": true,
+  "b2_clients_all_moved": true,
+  "returned_to_original_after_recovery": 64
+ },
+ "hap-srcc": {
+  "sources": 64,
+  "sticky_sources": 64,
+  "distribution": {
+   "b1": 23,
+   "b2": 9,
+   "b3": 15,
+   "b4": 17
+  },
+  "clients_on_b2": 9,
+  "clients_not_on_b2": 55,
+  "moved_although_backend_healthy": 0,
+  "b2_marked_down": true,
+  "b2_marked_up": true,
+  "b2_clients_all_moved": true,
+  "returned_to_original_after_recovery": 64
+ }
+}

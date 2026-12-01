@@ -1,0 +1,11 @@
+30 trials planned, about 3 minutes still to run
+rate__py-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate0run1                                  rps=   9920 p99=  248.2ms cpu= 89.5% err=0 det=None
+rate__py-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate0run2                                  rps=   9498 p99=  248.0ms cpu= 91.3% err=0 det=None
+rate__py-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate0run3                                  rps=   9715 p99=  247.9ms cpu= 89.8% err=0 det=None
+rate__hap-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate0run1                                 rps=  10242 p99=  251.3ms cpu= 33.0% err=0 det=None
+rate__hap-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate0run2                                 rps=  10150 p99=  250.9ms cpu= 33.8% err=0 det=None
+rate__hap-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate0run3                                 rps=  10506 p99=  249.9ms cpu= 33.2% err=0 det=None
+--- 10/30 done, 2.5 min elapsed
+--- 20/30 done, 2.5 min elapsed
+--- 30/30 done, 2.5 min elapsed
+all done in 2.5 min

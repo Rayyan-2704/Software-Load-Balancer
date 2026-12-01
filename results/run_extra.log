@@ -1,0 +1,28 @@
+24 trials planned, about 14 minutes still to run
+rate__py-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate50run1                                 rps=   8675 p99=  251.4ms cpu= 89.6% err=0 det=None
+rate__py-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate50run2                                 rps=   8792 p99=  251.6ms cpu= 90.5% err=0 det=None
+rate__py-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate50run3                                 rps=   8925 p99=  251.7ms cpu= 88.9% err=0 det=None
+rate__hap-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate50run1                                rps=   9010 p99=  252.1ms cpu= 36.6% err=0 det=None
+rate__hap-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate50run2                                rps=   9002 p99=  251.5ms cpu= 35.8% err=0 det=None
+rate__hap-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate50run3                                rps=   9004 p99=  253.1ms cpu= 36.5% err=0 det=None
+rate__py-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate10run1                                 rps=   1804 p99=  281.4ms cpu= 36.5% err=0 det=None
+rate__py-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate10run2                                 rps=   1805 p99=  281.6ms cpu= 38.5% err=0 det=None
+rate__py-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate10run3                                 rps=   1806 p99=  281.5ms cpu= 40.5% err=0 det=None
+rate__hap-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate10run1                                rps=   1807 p99=  281.4ms cpu= 18.0% err=0 det=None
+--- 10/24 done, 4.1 min elapsed
+rate__hap-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate10run2                                rps=   1806 p99=  281.5ms cpu= 17.9% err=0 det=None
+rate__hap-lc__c200__rtt0__loss0__nofault__i1.0f3__r2__rate10run3                                rps=   1806 p99=  281.4ms cpu= 17.5% err=0 det=None
+loss__py-lc__c200__rtt0__loss1__nofault__i1.0f3__r2__run1                                       rps=   8228 p99=  258.4ms cpu= 80.6% err=0 det=None
+loss__py-lc__c200__rtt0__loss1__nofault__i1.0f3__r2__run2                                       rps=   7992 p99=  258.3ms cpu= 84.9% err=0 det=None
+loss__py-lc__c200__rtt0__loss1__nofault__i1.0f3__r2__run3                                       rps=   8117 p99=  257.5ms cpu= 82.1% err=0 det=None
+loss__hap-lc__c200__rtt0__loss1__nofault__i1.0f3__r2__run1                                      rps=   8262 p99=  262.4ms cpu= 29.6% err=0 det=None
+loss__hap-lc__c200__rtt0__loss1__nofault__i1.0f3__r2__run2                                      rps=   8183 p99=  263.1ms cpu= 29.7% err=0 det=None
+loss__hap-lc__c200__rtt0__loss1__nofault__i1.0f3__r2__run3                                      rps=   8166 p99=  261.7ms cpu= 29.4% err=0 det=None
+loss__py-lc__c200__rtt0__loss2__nofault__i1.0f3__r2__run1                                       rps=   6473 p99=  286.7ms cpu= 80.8% err=0 det=None
+loss__py-lc__c200__rtt0__loss2__nofault__i1.0f3__r2__run2                                       rps=   6516 p99=  288.1ms cpu= 77.8% err=0 det=None
+--- 20/24 done, 9.6 min elapsed
+loss__py-lc__c200__rtt0__loss2__nofault__i1.0f3__r2__run3                                       rps=   6456 p99=  288.0ms cpu= 80.6% err=0 det=None
+loss__hap-lc__c200__rtt0__loss2__nofault__i1.0f3__r2__run1                                      rps=   6657 p99=  297.3ms cpu= 26.7% err=0 det=None
+loss__hap-lc__c200__rtt0__loss2__nofault__i1.0f3__r2__run2                                      rps=   6660 p99=  291.9ms cpu= 25.7% err=0 det=None
+loss__hap-lc__c200__rtt0__loss2__nofault__i1.0f3__r2__run3                                      rps=   6688 p99=  291.5ms cpu= 25.4% err=0 det=None
+all done in 11.9 min
