@@ -152,7 +152,7 @@ the screenshots for the report with these display filters:
 
 ## 7. AI assistance disclosure
 
-This implementation, the experiment harness, the analysis scripts and the first draft of the report were produced with
+The logic is build and developed the members. However, this implementation, the experiment harness, the analysis scripts and the first draft of the report were produced with
 the help of Claude (Anthropic) from the team's proposal and the course project description. The team must read and
 understand the code, re-run the experiments on its own machine, and replace the draft text/figures wherever its own
 measurements differ. Follow the course's AI-use policy when submitting.
