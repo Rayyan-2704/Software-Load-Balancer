@@ -1,10 +1,10 @@
 System,b1 share %,b2 share %,b3 share %,b4 share %,b1 load/cap %,b2 load/cap %,b3 load/cap %,b4 load/cap %
-Python RR,25.0,25.0,25.2,24.7,2,6,25,98
-Python LC,60.5,29.7,7.8,2.0,46,90,94,97
-Python dynamic,61.8,28.9,7.5,1.9,49,92,96,98
-Python Thompson,67.8,24.8,6.5,0.9,59,86,91,49
-Python IP-hash,100.0,0.0,0.0,0.0,79,0,0,0
-HAProxy RR,25.0,25.0,25.0,25.0,2,6,25,99
-HAProxy leastconn,65.5,25.6,7.1,1.9,53,83,92,97
-HAProxy source,0.0,0.0,100.0,0.0,0,0,93,0
+Python RR,25.0,25.0,25.2,24.8,2,6,25,97
+Python LC,66.4,25.2,6.6,1.7,59,90,94,98
+Python dynamic,66.0,25.7,6.6,1.7,60,94,96,98
+Python Thompson,73.1,20.9,5.4,0.6,81,92,95,45
+Python IP-hash,100.0,0.0,0.0,0.0,77,0,0,0
+HAProxy RR,25.0,25.0,25.0,25.0,2,6,24,98
+HAProxy leastconn,66.7,24.7,6.8,1.8,58,86,95,98
+HAProxy source,0.0,0.0,100.0,0.0,0,0,87,0
 capacity share,75.3,18.8,4.7,1.2,,,,

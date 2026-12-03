@@ -21,17 +21,18 @@ Everything the proposal promises is implemented and was run end to end (see `doc
 
 ## 1. Requirements
 
-Linux with root access (network namespaces). Tested on a 2-vCPU machine, Linux 6.x, Python 3.13.
+Ubuntu with root access for network namespaces and Python 3.11+ (the proxy uses `asyncio.timeout`). No container runtime is needed.
+
+Run the setup script once from the project root:
 
 ```bash
-sudo apt-get install -y iproute2 iptables tcpdump tshark haproxy wrk traceroute iputils-ping \
-                        libnetfilter-queue-dev python3-psutil python3-matplotlib python3-pandas python3-flask
-# only needed for the python-docx report generator:  pip install python-docx
-gcc -O2 -o topology/nfdelay topology/nfdelay.c -lnetfilter_queue -lnfnetlink     # only used when tc netem is missing
+sudo bash setup-ubuntu.sh
 ulimit -n 65536        # 500 connections need more than the default 1024 file descriptors
 ```
 
-The load balancer itself uses only the Python standard library (Python 3.11+, because of `asyncio.timeout`).
+The script installs HAProxy, wrk, routing and packet-capture tools, and all Python analysis/report dependencies. It also makes the topology scripts executable and builds `topology/nfdelay`, which is used only when `tc netem` is unavailable. It does not start the project.
+
+The load balancer itself uses only the Python standard library.
 
 ## 2. Quick start
 
@@ -92,12 +93,12 @@ sudo topology/topo.sh up
 sudo python3 bench/capture.py              # about 1.5 min  -> results/pcap/*.pcapng
 sudo python3 bench/run_all.py --list       # shows the plan and the time it needs
 sudo python3 bench/run_all.py              # 120 trials, about 85 min, resumable (skips finished trials)
-sudo python3 bench/run_all.py --only rate,loss   # bandwidth (tbf) and loss conditions, 36 trials, about 15 min
+sudo python3 bench/run_all.py --only rate,loss   # bandwidth (tbf) and loss conditions, 30 trials, about 15 min
 sudo python3 bench/iphash_stability.py     # IP-hash / consistent hash behaviour when a backend fails
 sudo python3 bench/drain_demo.py           # graceful draining versus a hard kill
 python3 bench/analyze.py                   # tables -> results/tables, figures -> docs/figures
 python3 bench/make_diagrams.py             # topology figure + annotated packet figures
-python3 docs/build_report.py               # docs/REPORT.docx
+python3 Docs/build_report.py               # docs/REPORT.docx
 ```
 
 Backend farm (deliberately unequal; capacity = workers / delay):
@@ -109,7 +110,7 @@ Backend farm (deliberately unequal; capacity = workers / delay):
 | b3 | 10.10.3.13 | 20 ms | 16 | about 800 req/s |
 | b4 | 10.10.3.14 | 40 ms | 8 | about 200 req/s |
 
-The reported results are in `results/` (150 trials, `results/tables/*.md|csv`, `results/summary.json`). Main runs last 40 s (kill at 20 s, restart at 32 s); change `DUR` in `bench/run_all.py` for 60 s runs.
+The generated results are in `results/` (`results/tables/*.md|csv`, `results/summary.json`). Main runs last 40 s (kill at 20 s, restart at 32 s); change `DUR` in `bench/run_all.py` for 60 s runs.
 Every trial writes `results/raw/<name>.json` (wrk result, per-backend counters sampled every 100 ms,
 LB CPU, detection and re-admission time, LB event log). `analyze.py` is the only thing that turns those into the report numbers.
 
