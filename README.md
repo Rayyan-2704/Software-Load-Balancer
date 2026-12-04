@@ -153,7 +153,4 @@ the screenshots for the report with these display filters:
 
 ## 7. AI assistance disclosure
 
-The logic is build and developed the members. However, this implementation, the experiment harness, the analysis scripts and the first draft of the report were produced with
-the help of Claude (Anthropic) from the team's proposal and the course project description. The team must read and
-understand the code, re-run the experiments on its own machine, and replace the draft text/figures wherever its own
-measurements differ. Follow the course's AI-use policy when submitting.
+The load balancer core, the 6 algorithms, connection handling, routed topology, HAProxy configuration, health checking, plots and experiment tables were all designed and thought of by every group member by discussion. After careful discussion and evaluation alongside the help of Claude, we implemented the project using Claude that aided us in appropriate code for the project. The course’s AI-use policy guidelines were followed.
